@@ -31,6 +31,8 @@ Use *PuTTY*, ssh to 192.168.1.43
 -- requests
 - Server (Service)
 -- web.py==0.40.dev0
+-- spidev
+-- PyYAML
 
 ### Start service
 cd /opt/audio/AudioController/
