@@ -28,11 +28,11 @@ Use *PuTTY*, ssh to 192.168.1.43
 
 ### Python Libs (pip install)
 - Client (ServiceTest)
--- requests
+  - requests
 - Server (Service)
--- web.py==0.40.dev0
--- spidev
--- PyYAML
+  - web.py==0.40.dev0
+  - spidev
+  - PyYAML
 
 ### Start service
 cd /opt/audio/AudioController/
