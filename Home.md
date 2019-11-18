@@ -21,7 +21,8 @@ ssh pi@raspberrypi
 - Password: <on the box>
 
 ## Set-up
-*OS*: Raspbian Jessie Lite
+*OS*: Raspbian Lite
+
     # update system
     sudo apt-get update
 
@@ -33,14 +34,17 @@ ssh pi@raspberrypi
     mkdir /opt/audio
     ./install.sh
 
-    # install python libraries
+    # install dependencies
     sudo apt-get install python3-pip
+    sudo python3 -m pip install RPi.GPIO
+    sudo python3 -m pip install spidev
     sudo python3 -m pip install web.py
 
-### Python Libs (pip install)
-- web.py
-- spidev
-- PyYAML
+## Raspbian Configuration
+'nano /boot/config.txt'
+
+    dtparam=spi=on  # line to uncomment
+    audio_pwm_mode=2  # to avoid issue with noice on audio jack out
 
 ### Start service
 ./launch.sh
@@ -58,10 +62,4 @@ installation: `sudo apt-get install mpg123`
 play stream: `mpg123 "http://icecast.vrtcdn.be/radio1-high.mp3"`
 
 
-
-## Additional configuration
-### Issue with noice on jack out
-
-solution: add following line in /boot/config.txt:
-audio_pwm_mode=2
 
