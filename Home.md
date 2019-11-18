@@ -41,9 +41,9 @@ ssh pi@raspberrypi
     sudo python3 -m pip install web.py
 
 ## Raspbian Configuration
-with `nano /boot/config.txt`, edit following:
+with `sudo nano /boot/config.txt`, edit following:
 
-    dtparam=spi=on  # line to uncomment, requires restart
+    dtparam=spi=on  # line to uncomment in order to enable spi, requires restart
     audio_pwm_mode=2  # to avoid issue with noice on audio jack out
 
 ### Start service
