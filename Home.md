@@ -19,7 +19,7 @@
 Use *PuTTY*, ssh to 192.168.1.43
 
 - Username: pi
-- Password: raspberry
+- Password: <on the box>
 
 ## Configuration
 *OS*: Raspbian Jessie Lite
