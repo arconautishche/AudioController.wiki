@@ -15,28 +15,23 @@
 
 # RaspberryPi
 ## Connecting
-
-Use *PuTTY*, ssh to 192.168.1.43
+ssh pi@raspberrypi
 
 - Username: pi
 - Password: <on the box>
 
-## Configuration
+## Set-up
 *OS*: Raspbian Jessie Lite
-
-## AudioController Service Software
-
+`
+test
+`
 ### Python Libs (pip install)
-- Client (ServiceTest)
-  - requests
-- Server (Service)
-  - web.py==0.40.dev0
-  - spidev
-  - PyYAML
+- web.py
+- spidev
+- PyYAML
 
 ### Start service
-cd /opt/audio/AudioController/
-python AudioServiceRPi.py
+./launch.sh
 
 ### Configure autostart
 from: http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/
