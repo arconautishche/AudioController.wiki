@@ -39,9 +39,9 @@ ssh pi@raspberrypi
     sudo python3 -m pip install RPi.GPIO
     sudo python3 -m pip install spidev
     sudo python3 -m pip install web.py
+    sudo apt-get install mpg123
 
-## Raspbian Configuration
-with `sudo nano /boot/config.txt`, edit following:
+**Edit boot configuration**: with `sudo nano /boot/config.txt`:
 
     dtparam=spi=on  # line to uncomment in order to enable spi, requires restart
     audio_pwm_mode=2  # to avoid issue with noice on audio jack out
