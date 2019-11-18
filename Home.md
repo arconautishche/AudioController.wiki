@@ -22,8 +22,20 @@ ssh pi@raspberrypi
 
 ## Set-up
 *OS*: Raspbian Jessie Lite
+    # update system
+    sudo apt-get update
 
-    test
+    # set up source code
+    sudo apt-get install git
+    mkdir ~/git
+    cd ~/git
+    git clone https://github.com/arconautishche/AudioController.git
+    mkdir /opt/audio
+    ./install.sh
+
+    # install python libraries
+    sudo apt-get install python3-pip
+    sudo python3 -m pip install web.py
 
 ### Python Libs (pip install)
 - web.py
