@@ -41,6 +41,9 @@ ssh pi@raspberrypi
     sudo python3 -m pip install web.py
     sudo apt-get install mpg123
 
+    # install raspotify
+    curl -sL https://dtcooper.github.io/raspotify/install.sh | sh
+
 **Edit boot configuration**: with `sudo nano /boot/config.txt`:
 
     dtparam=spi=on  # line to uncomment in order to enable spi, requires restart
@@ -51,9 +54,3 @@ ssh pi@raspberrypi
 ## Testing and operating
 - Check python services running: `ps -aux | grep python` (current process shown as well)
 - Manually start service: `./launch.sh`
-
-
-
-## Additional Software
-### raspotify
-https://github.com/dtcooper/raspotify
