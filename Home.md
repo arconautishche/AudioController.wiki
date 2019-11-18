@@ -22,9 +22,9 @@ ssh pi@raspberrypi
 
 ## Set-up
 *OS*: Raspbian Jessie Lite
-`
-test
-`
+
+    test
+
 ### Python Libs (pip install)
 - web.py
 - spidev
