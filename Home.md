@@ -49,7 +49,12 @@ ssh pi@raspberrypi
     dtparam=spi=on  # line to uncomment in order to enable spi, requires restart
     audio_pwm_mode=2  # to avoid issue with noice on audio jack out
 
-**Configure autostart**: <http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/>
+###Configure autostart
+from: <http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/>
+    sudo crontab -e
+
+in crontab file, add following line:
+    @reboot /opt/audio/launch
 
 ## Testing and operating
 - Check python services running: `ps -aux | grep python` (current process shown as well)
