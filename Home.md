@@ -51,9 +51,11 @@ ssh pi@raspberrypi
 
 ### Configure autostart
 from: <http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/>
+
     sudo crontab -e
 
 in crontab file, add following line:
+
     @reboot /opt/audio/launch
 
 ## Testing and operating
