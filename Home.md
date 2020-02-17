@@ -39,6 +39,7 @@ ssh pi@raspberrypi
     sudo python3 -m pip install RPi.GPIO
     sudo python3 -m pip install spidev
     sudo python3 -m pip install web.py
+    sudo python3 -m pip install pyalsaaudio
     sudo apt-get install mpg123
 
     # install raspotify
@@ -60,4 +61,5 @@ in crontab file, add following line:
 
 ## Testing and operating
 - Check python services running: `ps -aux | grep python` (current process shown as well)
+- Kill service: `sudo kill <process_id>`
 - Manually start service: `./launch.sh`
