@@ -59,6 +59,10 @@ in crontab file, add following line:
 
     @reboot /opt/audio/launch
 
+### Configure librespot (raspotify) to update the AudioController
+from: <https://github.com/librespot-org/librespot/wiki/Options>
+
+
 ## Testing and operating
 - Check python services running: `ps -aux | grep python` (current process shown as well)
 - Kill service: `sudo kill <process_id>`
