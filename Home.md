@@ -61,6 +61,9 @@ in crontab file, add following line:
 
 ### Configure librespot (raspotify) to update the AudioController
 from: <https://github.com/librespot-org/librespot/wiki/Options>
+Edit Raspotify config file with `sudo nano /etc/default/raspotify`
+
+    OPTIONS = "--onevent curl"
 
 
 ## Testing and operating
