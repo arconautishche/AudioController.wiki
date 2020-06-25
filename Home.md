@@ -39,6 +39,7 @@ ssh pi@raspberrypi
     sudo python3 -m pip install RPi.GPIO
     sudo python3 -m pip install spidev
     sudo python3 -m pip install web.py
+    sudo apt-get install libasound2-dev
     sudo python3 -m pip install pyalsaaudio
     sudo apt-get install mpg123
 
